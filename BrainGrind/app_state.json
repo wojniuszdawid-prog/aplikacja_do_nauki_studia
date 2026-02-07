@@ -1,0 +1,18 @@
+{
+  "subjects": {
+    "Sieci komputerowe": {
+      "progress_index": 0,
+      "wrong_ids": []
+    },
+    "Programowanie obiektowe (C#)": {
+      "progress_index": 0,
+      "wrong_ids": []
+    },
+    "Statystyka i probabilistyka": {
+      "progress_index": 8,
+      "wrong_ids": [
+        "STAT-003"
+      ]
+    }
+  }
+}

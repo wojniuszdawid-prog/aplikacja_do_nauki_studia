@@ -1,0 +1,358 @@
+{
+  "version": 2,
+  "generated_at": "2026-02-02",
+  "note": "Dodatkowy pakiet z typami: multiple_choice, order, match, gap_choice. Do podpięcia do tej samej aplikacji co quiz_3_przedmioty.json.",
+  "subjects": [
+    {
+      "name": "Sieci komputerowe",
+      "topics": [
+        {
+          "name": "CRC, kodowania, WiFi",
+          "items": [
+            {
+              "type": "multiple_choice",
+              "question": "CRC: które stwierdzenia są prawdziwe?",
+              "options": [
+                "W CRC wykonuje się dzielenie wielomianów w GF(2) (XOR zamiast odejmowania).",
+                "Reszta z dzielenia jest dopisywana do ramki jako FCS.",
+                "W CRC używa się dodawania modulo 10.",
+                "Wielomian generatora musi mieć stopień równy 0."
+              ],
+              "answers": [
+                "W CRC wykonuje się dzielenie wielomianów w GF(2) (XOR zamiast odejmowania).",
+                "Reszta z dzielenia jest dopisywana do ramki jako FCS."
+              ],
+              "explanation": "CRC działa w GF(2): operacje to XOR, a reszta (FCS) jest dołączana do danych.",
+              "generated": true
+            },
+            {
+              "type": "multiple_choice",
+              "question": "Kodowanie 4B/5B: wybierz poprawne stwierdzenia",
+              "options": [
+                "Zwiększa liczbę przejść (transition), ułatwiając odzysk zegara.",
+                "Zmniejsza narzut, bo 4 bity zamienia na 3 bity.",
+                "Jest używane m.in. w 100BASE-TX (z NRZI/MLT-3).",
+                "Gwarantuje, że w ciągu 5 bitów nie wystąpi 00000."
+              ],
+              "answers": [
+                "Zwiększa liczbę przejść (transition), ułatwiając odzysk zegara.",
+                "Jest używane m.in. w 100BASE-TX (z NRZI/MLT-3).",
+                "Gwarantuje, że w ciągu 5 bitów nie wystąpi 00000."
+              ],
+              "generated": true
+            },
+            {
+              "type": "order",
+              "prompt": "Ułóż kroki obliczania CRC (kafelek po kafelku)",
+              "tiles": [
+                "1) Dopisz zera",
+                "2) Podziel (XOR) przez wielomian generatora",
+                "3) Weź resztę",
+                "4) Dopisz resztę jako FCS",
+                "5) Wyślij ramkę"
+              ],
+              "answer_order": [
+                "1) Dopisz zera",
+                "2) Podziel (XOR) przez wielomian generatora",
+                "3) Weź resztę",
+                "4) Dopisz resztę jako FCS",
+                "5) Wyślij ramkę"
+              ],
+              "explanation": "Najpierw dopisujesz zera, liczysz resztę, dopisujesz ją do danych i wysyłasz.",
+              "generated": true
+            },
+            {
+              "type": "match",
+              "prompt": "Dopasuj pojęcie do opisu",
+              "left": [
+                "CIDR",
+                "Maska sieci",
+                "Adres sieci",
+                "Adres rozgłoszeniowy (broadcast)"
+              ],
+              "right": [
+                "Zapis prefiksu /n opisujący długość części sieciowej",
+                "Określa, które bity IP należą do sieci",
+                "Pierwszy adres w podsieci (hosty=0)",
+                "Ostatni adres w podsieci (hosty=1)"
+              ],
+              "pairs": {
+                "CIDR": "Zapis prefiksu /n opisujący długość części sieciowej",
+                "Maska sieci": "Określa, które bity IP należą do sieci",
+                "Adres sieci": "Pierwszy adres w podsieci (hosty=0)",
+                "Adres rozgłoszeniowy (broadcast)": "Ostatni adres w podsieci (hosty=1)"
+              },
+              "generated": true
+            },
+            {
+              "type": "gap_choice",
+              "sentence": "W modelu TCP/IP warstwa ____ odpowiada za routowanie, a protokół ____ jest wykorzystywany do komunikatów kontrolnych (np. ping).",
+              "gaps": [
+                {
+                  "blank": "____",
+                  "options": [
+                    "łącza danych",
+                    "internet",
+                    "aplikacji",
+                    "transportu"
+                  ],
+                  "answer": "internet"
+                },
+                {
+                  "blank": "____",
+                  "options": [
+                    "ICMP",
+                    "HTTP",
+                    "FTP",
+                    "SMB"
+                  ],
+                  "answer": "ICMP"
+                }
+              ],
+              "generated": true
+            },
+            {
+              "type": "multiple_choice",
+              "question": "WPA/WPA2/WPA3: wybierz prawdziwe stwierdzenia",
+              "options": [
+                "WPA2-PSK opiera się o mechanizm 4-way handshake.",
+                "WPA3 wprowadza SAE zamiast klasycznego PSK handshake.",
+                "WEP jest bezpieczniejszy niż WPA2.",
+                "WPA2-Enterprise zwykle używa 802.1X / RADIUS."
+              ],
+              "answers": [
+                "WPA2-PSK opiera się o mechanizm 4-way handshake.",
+                "WPA3 wprowadza SAE zamiast klasycznego PSK handshake.",
+                "WPA2-Enterprise zwykle używa 802.1X / RADIUS."
+              ],
+              "generated": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Programowanie obiektowe (C#)",
+      "topics": [
+        {
+          "name": "OOP + wyjątki + serializacja",
+          "items": [
+            {
+              "type": "multiple_choice",
+              "question": "W C# wybierz cechy programowania obiektowego (OOP)",
+              "options": [
+                "Enkapsulacja",
+                "Dziedziczenie",
+                "Polimorfizm",
+                "Normalizacja baz danych"
+              ],
+              "answers": [
+                "Enkapsulacja",
+                "Dziedziczenie",
+                "Polimorfizm"
+              ],
+              "generated": true
+            },
+            {
+              "type": "match",
+              "prompt": "Dopasuj pojęcie do definicji",
+              "left": [
+                "Interfejs",
+                "Klasa abstrakcyjna",
+                "Metoda wirtualna",
+                "Nadpisanie (override)"
+              ],
+              "right": [
+                "Definiuje kontrakt (sygnatury), bez implementacji stanu",
+                "Może zawierać częściową implementację i pola",
+                "Może zostać przesłonięta w klasie pochodnej",
+                "Własna implementacja metody bazowej w klasie pochodnej"
+              ],
+              "pairs": {
+                "Interfejs": "Definiuje kontrakt (sygnatury), bez implementacji stanu",
+                "Klasa abstrakcyjna": "Może zawierać częściową implementację i pola",
+                "Metoda wirtualna": "Może zostać przesłonięta w klasie pochodnej",
+                "Nadpisanie (override)": "Własna implementacja metody bazowej w klasie pochodnej"
+              },
+              "generated": true
+            },
+            {
+              "type": "order",
+              "prompt": "Ułóż kroki obsługi wyjątku (od najbardziej typowego do końca)",
+              "tiles": [
+                "throw (opcjonalnie)",
+                "try",
+                "catch",
+                "finally"
+              ],
+              "answer_order": [
+                "try",
+                "catch",
+                "finally",
+                "throw (opcjonalnie)"
+              ],
+              "explanation": "Najczęściej: try { } catch { } finally { }, a throw może wystąpić w środku do ponownego rzucenia.",
+              "generated": true
+            },
+            {
+              "type": "gap_choice",
+              "sentence": "Słowo kluczowe ____ służy do nadpisania metody wirtualnej, a ____ do zadeklarowania metody bez implementacji w klasie abstrakcyjnej.",
+              "gaps": [
+                {
+                  "blank": "____",
+                  "options": [
+                    "override",
+                    "virtual",
+                    "static",
+                    "new"
+                  ],
+                  "answer": "override"
+                },
+                {
+                  "blank": "____",
+                  "options": [
+                    "abstract",
+                    "sealed",
+                    "partial",
+                    "params"
+                  ],
+                  "answer": "abstract"
+                }
+              ],
+              "generated": true
+            },
+            {
+              "type": "multiple_choice",
+              "question": "Serializacja: zaznacz poprawne stwierdzenia",
+              "options": [
+                "Serializacja to zapis obiektu do formatu (np. JSON/XML) w celu przechowania/transferu.",
+                "Deserializacja odtwarza obiekt ze strumienia/tekstu.",
+                "ISerializable służy do pełnej kontroli nad procesem serializacji.",
+                "Serializacja zawsze jest szyfrowaniem danych."
+              ],
+              "answers": [
+                "Serializacja to zapis obiektu do formatu (np. JSON/XML) w celu przechowania/transferu.",
+                "Deserializacja odtwarza obiekt ze strumienia/tekstu.",
+                "ISerializable służy do pełnej kontroli nad procesem serializacji."
+              ],
+              "generated": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Statystyka i probabilistyka",
+      "topics": [
+        {
+          "name": "Testy, przedziały ufności, normalny",
+          "items": [
+            {
+              "type": "multiple_choice",
+              "question": "Rozkład normalny N(μ, σ²): wybierz prawdziwe stwierdzenia",
+              "options": [
+                "Jest symetryczny względem średniej μ.",
+                "Ma dwa parametry: μ i σ (lub σ²).",
+                "P(X=μ) jest największe i dodatnie (dla zmiennej ciągłej).",
+                "Standaryzacja polega na Z=(X-μ)/σ."
+              ],
+              "answers": [
+                "Jest symetryczny względem średniej μ.",
+                "Ma dwa parametry: μ i σ (lub σ²).",
+                "Standaryzacja polega na Z=(X-μ)/σ."
+              ],
+              "explanation": "Dla zmiennej ciągłej P(X=μ)=0, więc to zdanie jest fałszywe.",
+              "generated": true
+            },
+            {
+              "type": "match",
+              "prompt": "Dopasuj pojęcie do opisu",
+              "left": [
+                "Przedział ufności",
+                "Hipoteza zerowa H0",
+                "p-value",
+                "Błąd I rodzaju"
+              ],
+              "right": [
+                "Zakres wartości parametru z określonym poziomem ufności",
+                "Założenie testowane w procedurze weryfikacji",
+                "Prawdopodobieństwo uzyskania wyniku co najmniej tak ekstremalnego przy założeniu H0",
+                "Odrzucenie prawdziwej hipotezy zerowej"
+              ],
+              "pairs": {
+                "Przedział ufności": "Zakres wartości parametru z określonym poziomem ufności",
+                "Hipoteza zerowa H0": "Założenie testowane w procedurze weryfikacji",
+                "p-value": "Prawdopodobieństwo uzyskania wyniku co najmniej tak ekstremalnego przy założeniu H0",
+                "Błąd I rodzaju": "Odrzucenie prawdziwej hipotezy zerowej"
+              },
+              "generated": true
+            },
+            {
+              "type": "order",
+              "prompt": "Ułóż kroki testowania hipotez (procedura klasyczna)",
+              "tiles": [
+                "1) Sformułuj H0 i H1",
+                "2) Ustal poziom istotności α",
+                "3) Dobierz statystykę testową",
+                "4) Wyznacz obszar krytyczny / p-value",
+                "5) Podejmij decyzję"
+              ],
+              "answer_order": [
+                "1) Sformułuj H0 i H1",
+                "2) Ustal poziom istotności α",
+                "3) Dobierz statystykę testową",
+                "4) Wyznacz obszar krytyczny / p-value",
+                "5) Podejmij decyzję"
+              ],
+              "generated": true
+            },
+            {
+              "type": "gap_choice",
+              "sentence": "Jeśli poziom ufności wynosi 95%, to poziom istotności α wynosi ____. W teście dwustronnym obszar krytyczny dzieli się na ____ ogony.",
+              "gaps": [
+                {
+                  "blank": "____",
+                  "options": [
+                    "0.05",
+                    "0.95",
+                    "0.5",
+                    "0.005"
+                  ],
+                  "answer": "0.05"
+                },
+                {
+                  "blank": "____",
+                  "options": [
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                  ],
+                  "answer": "2"
+                }
+              ],
+              "generated": true
+            },
+            {
+              "type": "multiple_choice",
+              "question": "Korelacja i regresja: wybierz poprawne stwierdzenia",
+              "options": [
+                "Współczynnik korelacji Pearsona r jest w przedziale [-1, 1].",
+                "r=0 oznacza zawsze brak jakiejkolwiek zależności.",
+                "Regresja liniowa minimalizuje sumę kwadratów reszt.",
+                "W regresji liniowej nachylenie może być ujemne."
+              ],
+              "answers": [
+                "Współczynnik korelacji Pearsona r jest w przedziale [-1, 1].",
+                "Regresja liniowa minimalizuje sumę kwadratów reszt.",
+                "W regresji liniowej nachylenie może być ujemne."
+              ],
+              "explanation": "r=0 oznacza brak zależności liniowej, ale niekoniecznie brak zależności nieliniowej.",
+              "generated": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
